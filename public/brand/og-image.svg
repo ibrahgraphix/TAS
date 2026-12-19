@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#0B3D2E"/>
+  <circle cx="1090" cy="95" r="240" fill="#009A4E" fill-opacity="0.22"/>
+  <circle cx="120" cy="590" r="210" fill="#FFCC00" fill-opacity="0.1"/>
+  <g transform="translate(96, 150) scale(1.18)">
+    <circle cx="60" cy="60" r="54" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M30 40H90" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M60 40V84" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M34 62L46 82L54 68" stroke="#009A4E" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M68 78C74 84 86 83 87 74C88 65 71 64 72 56C73 49 84 48 89 53" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="90" cy="40" r="5" fill="#FFCC00"/>
+  </g>
+  <text x="96" y="382" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="60" letter-spacing="-0.02em">Tanzania Apps Solutions</text>
+  <rect x="96" y="408" width="96" height="6" rx="3" fill="#FFCC00"/>
+  <text x="96" y="468" fill="#E8F6EE" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="30">Modern Technology. Your Business. Real Results.</text>
+  <text x="96" y="518" fill="#B6D7C7" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="22">Arusha, Tanzania · tanzaniaappssolutions@gmail.com · +255 668 825 010</text>
+</svg>

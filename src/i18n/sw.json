@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "home": {
+      "title": "Tanzania Apps Solutions (TAS) | Teknolojia ya Kisasa kwa Biashara Yako",
+      "description": "TAS iliyopo Arusha, Tanzania inajenga tovuti, programu za simu, mifumo ya wavuti, SEO, hosting na uunganishaji wa domain."
+    },
+    "services": {
+      "title": "Huduma | Tanzania Apps Solutions (TAS)",
+      "description": "Fahamu huduma sita za msingi za TAS: Tovuti, Programu za Simu, Mifumo ya Wavuti, SEO, Hosting, na Uunganishaji wa Domain."
+    },
+    "portfolio": {
+      "title": "Kazi Zetu | Tanzania Apps Solutions (TAS)",
+      "description": "Tazama tovuti, maduka ya mtandaoni, na mifumo ya wavuti iliyojengwa na Tanzania Apps Solutions kwa biashara za Tanzania."
+    },
+    "about": {
+      "title": "Kuhusu Sisi | Tanzania Apps Solutions (TAS)",
+      "description": "Ijue Tanzania Apps Solutions, kampuni ya teknolojia ya Arusha inayosaidia biashara na taasisi kujenga mifumo ya kidijitali."
+    },
+    "contact": {
+      "title": "Omba Bei | Tanzania Apps Solutions (TAS)",
+      "description": "Omba makadirio ya tovuti, mfumo wa wavuti, programu ya simu, au matengenezo kutoka TAS. Tutakufuata moja kwa moja kwenye WhatsApp."
+    },
+    "privacy": {
+      "title": "Sera ya Faragha | Tanzania Apps Solutions (TAS)",
+      "description": "Maelezo mafupi na ya wazi kuhusu taarifa zinazokusanywa na Tanzania Apps Solutions kupitia fomu ya maombi na jinsi ya kuomba zifutwe."
+    },
+    "notFound": {
+      "title": "Ukurasa Haukupatikana | Tanzania Apps Solutions (TAS)",
+      "description": "Ukurasa unaoutafuta haupatikani. Rudi ukurasa wa mwanzo au wasiliana na Tanzania Apps Solutions."
+    }
+  },
+  "common": {
+    "skipToContent": "Ruka hadi maudhui makuu",
+    "brandName": "Tanzania Apps Solutions",
+    "tagline": "Teknolojia ya Kisasa. Biashara Yako. Matokeo Halisi.",
+    "slogan": "Biashara yako na mfumo, si chaos!",
+    "location": "Arusha, Tanzania",
+    "getQuote": "Omba Bei",
+    "viewWork": "Tazama Kazi Zetu",
+    "viewAllProjects": "Tazama Miradi Yote",
+    "learnMore": "Jifunze zaidi",
+    "requestService": "Omba huduma hii",
+    "viewCaseStudy": "Tazama maelezo",
+    "startSimilar": "Anzisha mradi kama huu",
+    "visitLive": "Tembelea Tovuti",
+    "liveLabel": "Hewa",
+    "chatWhatsApp": "Zungumza WhatsApp",
+    "whatsappGreeting": "Habari TAS! Ningependa kujadili mradi wa kidijitali kwa ajili ya biashara yangu.",
+    "backToPortfolio": "Rudi kwenye Kazi Zetu",
+    "menuOpen": "Fungua menyu",
+    "menuClose": "Funga menyu",
+    "languageToggleLabel": "Badilisha lugha",
+    "logoAlt": "Nembo ya Tanzania Apps Solutions"
+  },
+  "nav": {
+    "home": "Nyumbani",
+    "services": "Huduma",
+    "portfolio": "Kazi Zetu",
+    "about": "Kuhusu",
+    "contact": "Wasiliana"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Arusha, Tanzania",
+      "headline": "Tengeneza Maendeleo ya Kidijitali na TAS",
+      "subheadline": "Tunasaidia biashara, taasisi na jamii kujenga mifumo ya kisasa yenye tija, kuongeza ufanisi, na kufikia wateja wengi zaidi kupitia teknolojia.",
+      "primaryCta": "Omba Bei",
+      "secondaryCta": "Tazama Kazi Zetu",
+      "mockupCaption": "Baadhi ya mifumo na tovuti zilizojengwa na Tanzania Apps Solutions"
+    },
+    "trust": {
+      "items": [
+        {
+          "title": "Salama na Inaaminika",
+          "subtitle": "Uhandisi uliopangwa na hosting yenye uhakika."
+        },
+        {
+          "title": "Suluhisho za Ubunifu",
+          "subtitle": "Ubunifu unaolenga mahitaji halisi ya biashara."
+        },
+        {
+          "title": "Wateja Wanaridhika",
+          "subtitle": "Mawasiliano ya wazi na matokeo ya vitendo."
+        },
+        {
+          "title": "Utoaji wa Huduma Kwa Wakati",
+          "subtitle": "Hatua zilizopangwa kuanzia wazo hadi uzinduzi."
+        }
+      ]
+    },
+    "services": {
+      "kicker": "Huduma Zetu",
+      "title": "Huduma sita maalum za teknolojia kwa biashara zinazokua",
+      "subtitle": "Kila huduma imeundwa kuleta mpangilio, kasi, na miundombinu ya uhakika ya kidijitali kwenye kazi yako.",
+      "exploreAll": "Tazama huduma zote"
+    },
+    "featured": {
+      "kicker": "Kazi Teule",
+      "title": "Miradi ya hivi karibuni kwa biashara za Tanzania",
+      "subtitle": "Mifumo na tovuti halisi katika sekta ya ujenzi, mitindo, utalii, na migahawa."
+    },
+    "process": {
+      "kicker": "Jinsi Tunavyofanya Kazi",
+      "title": "Njia iliyo wazi kutoka wazo hadi uzinduzi",
+      "subtitle": "Hakuna kubahatisha wala kusubiri bila taarifa. Kila hatua iko wazi na rahisi kufuatilia.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Gundua",
+          "description": "Tunasikiliza malengo yako, tunapitia namna biashara yako inavyofanya kazi sasa, na tunakubaliana wigo wa mradi."
+        },
+        {
+          "number": "02",
+          "title": "Buni",
+          "description": "Tunapanga muonekano safi, mtiririko wa mtumiaji, na kurasa zinazoendana na simu kabla ya kuanza ujenzi."
+        },
+        {
+          "number": "03",
+          "title": "Jenga",
+          "description": "Tunajenga tovuti, programu ya simu, au mfumo wako wa wavuti kwa teknolojia ya kisasa, usalama, na kasi."
+        },
+        {
+          "number": "04",
+          "title": "Zindua na Saidia",
+          "description": "Tunaunganisha domain yako, tunapakia kwenye hosting ya uhakika, na tunaendelea kukusaidia biashara yako inapokua."
+        }
+      ]
+    },
+    "why": {
+      "kicker": "Kwa Nini TAS",
+      "title": "Teknolojia ya vitendo inayoelewa mazingira ya biashara Tanzania",
+      "subtitle": "Biashara yako na mfumo, si chaos!",
+      "points": [
+        {
+          "title": "Uelewa wa Mazingira ya Ndani",
+          "description": "Tunabuni kwa kuzingatia wateja wa Tanzania, matumizi makubwa ya simu, na mwenendo halisi wa kazi za kila siku."
+        },
+        {
+          "title": "Mawasiliano Kupitia WhatsApp",
+          "description": "Taarifa za haraka, mrejesho wa hatua kwa hatua, na msaada wa moja kwa moja pale unapowasiliana na wateja wako."
+        },
+        {
+          "title": "Teknolojia ya Kisasa",
+          "description": "Zana imara na za haraka zikiwemo React, TypeScript, Node.js, Golang, PostgreSQL, Supabase, na Tailwind CSS."
+        },
+        {
+          "title": "Msaada Endelevu",
+          "description": "Kuanzia usajili wa domain na hosting hadi masasisho na SEO, tunakusaidia mfumo wako uendelee kufanya kazi vyema."
+        }
+      ]
+    },
+    "ctaBanner": {
+      "title": "Uko tayari kuanza mradi wako?",
+      "subtitle": "Tuambie unachotaka kujenga. Tutapitia ombi lako na kuwasiliana nawe moja kwa moja kwenye WhatsApp kujadili wigo na hatua zinazofuata.",
+      "primaryCta": "Omba Bei",
+      "whatsappCta": "Tuma Ujumbe WhatsApp"
+    }
+  },
+  "servicesPage": {
+    "kicker": "Tunachojenga",
+    "title": "Huduma za teknolojia kwa uwazi na ukuaji",
+    "subtitle": "Huduma sita za msingi zinazokidhi mahitaji yako kuanzia tovuti ya kwanza ya biashara hadi mifumo maalum ya wavuti, programu za simu, SEO, hosting, na domain.",
+    "includedLabel": "Kinachojumuishwa",
+    "idealForLabel": "Inafaa zaidi kwa",
+    "faq": {
+      "kicker": "Maswali Yanayoulizwa Mara Kwa Mara",
+      "title": "Maswali na majibu",
+      "items": [
+        {
+          "question": "Inachukua muda gani kujenga tovuti au mfumo wa wavuti?",
+          "answer": "Muda unategemea ukubwa wa mradi, idadi ya kurasa, na vipengele maalum unavyohitaji. Baada ya kutuma ombi lako, tunapitia maelezo na kukupa ratiba halisi kabla ya kuanza."
+        },
+        {
+          "question": "Huduma zenu zinagharimu kiasi gani?",
+          "answer": "Hatuweki bei za kudumu kwa sababu kila biashara ina mahitaji tofauti. Tunajadili bei baada ya kutuma ombi lako ili ulipe kulingana na kile mradi wako unachohitaji."
+        },
+        {
+          "question": "Je, mnatoa matengenezo baada ya uzinduzi?",
+          "answer": "Ndiyo. Tunatoa huduma za hosting, masasisho ya usalama, usimamizi wa domain, uboreshaji wa SEO, na msaada wa kiufundi ili tovuti au mfumo wako uendelee kuwa imara."
+        },
+        {
+          "question": "Je, mnaweza kujenga tovuti kwa Kiswahili na Kiingereza?",
+          "answer": "Ndiyo. Tunajenga tovuti za lugha mbili (Kiswahili na Kiingereza) ili wageni wako wabadilishe lugha papo hapo bila kupoteza ukurasa waliopo."
+        },
+        {
+          "question": "Malipo yanafanyika vipi?",
+          "answer": "Baada ya kukubaliana wigo wa kazi, matokeo, na muda kupitia WhatsApp au barua pepe, tunashirikisha mpango wa malipo kwa awamu kabla ya kazi kuanza."
+        }
+      ]
+    }
+  },
+  "portfolioPage": {
+    "kicker": "Kazi Zetu",
+    "title": "Miradi iliyojengwa kwa biashara halisi",
+    "subtitle": "Chunguza tovuti, maduka ya mtandaoni, na mifumo maalum ya wavuti iliyojengwa na Tanzania Apps Solutions.",
+    "filters": {
+      "all": "Zote",
+      "website": "Tovuti",
+      "web-system": "Mifumo ya Wavuti",
+      "mobile-app": "Programu za Simu",
+      "e-commerce": "Biashara Mtandaoni"
+    },
+    "emptyState": "Hakuna miradi katika kategoria hii bado. Rudi hivi karibuni au tuwasiliane kuhusu kujenga mradi wako.",
+    "techStackLabel": "Teknolojia",
+    "overviewLabel": "Muhtasari wa Mradi",
+    "challengeLabel": "Changamoto",
+    "builtLabel": "Tulichokijenga",
+    "notFoundTitle": "Mradi haukupatikana",
+    "notFoundText": "Hatukuweza kupata maelezo ya mradi huo. Tazama miradi mingine kwenye ukurasa wa kazi zetu.",
+    "screenshotDisclaimer": "Muonekano wa kielelezo. Badilisha na picha halisi kwenye /public/projects/."
+  },
+  "aboutPage": {
+    "kicker": "Kuhusu TAS",
+    "title": "Tunasaidia biashara za Tanzania kutumia mifumo, si chaos",
+    "storyTitle": "Hadithi Yetu",
+    "storyParagraphs": [
+      "Tanzania Apps Solutions (TAS) ni kampuni ya teknolojia yenye makao yake Arusha, iliyojikita kusaidia biashara, taasisi, na jamii kote Tanzania kutumia zana za kisasa za kidijitali.",
+      "Biashara nyingi zenye uwezo hupoteza wateja au muda kwa sababu ya kutegemea ujumbe uliotawanyika, rekodi za mikono, au tovuti zisizofanya kazi vizuri kwenye simu. Tunajenga tovuti, programu za simu, na mifumo maalum ya wavuti inayoleta mpangilio na ufanisi.",
+      "Mchakato wetu ni wa moja kwa moja na wa uaminifu: tunasikiliza kwa makini, tunabuni kwa ustadi, tunajenga kwa teknolojia ya uhakika, na tunapatikana WhatsApp unapohitaji msaada."
+    ],
+    "missionTitle": "Dhamira Yetu",
+    "missionText": "Kuendesha mabadiliko ya kidijitali nchini Tanzania kupitia suluhisho za teknolojia bunifu na zinazofikika kwa urahisi.",
+    "visionTitle": "Maono Yetu",
+    "visionText": "Kuwa mtoa huduma bora zaidi wa suluhisho za kidijitali nchini Tanzania, tukiwezesha biashara na jamii.",
+    "valuesTitle": "Maadili Yetu ya Msingi",
+    "values": [
+      {
+        "title": "Uwazi",
+        "description": "Lugha rahisi, mifumo iliyopangwa, na mawasiliano ya wazi kuanzia mwanzo hadi mwisho."
+      },
+      {
+        "title": "Uaminifu",
+        "description": "Msimbo imara, hosting salama, na usanifu bora uliotengenezwa kuhudumia biashara yako kila siku."
+      },
+      {
+        "title": "Upatikanaji",
+        "description": "Suluhisho zinazoendana na simu na zenye kasi ili kuwafikia wateja wa Tanzania kwa urahisi."
+      },
+      {
+        "title": "Uwajibikaji",
+        "description": "Tunaheshimu wigo tuliyokubaliana, tunatoa taarifa za wazi kuhusu muda, na tunasimamia ubora wa kazi zetu."
+      }
+    ],
+    "techTitle": "Teknolojia Tunazotumia",
+    "techSubtitle": "Zana za kisasa na zilizothibitishwa kwa kasi, usalama, na urahisi wa matengenezo ya muda mrefu."
+  },
+  "contactPage": {
+    "kicker": "Omba Bei",
+    "title": "Tuambie kuhusu mradi wako",
+    "subtitle": "Tuma maelezo mafupi hapa chini. Huna haja ya kuweka barua pepe—tutawasiliana nawe moja kwa moja kwenye WhatsApp.",
+    "directTitle": "Mawasiliano ya Moja kwa Moja",
+    "directSubtitle": "Ungependa kututumia ujumbe sasa hivi? Wasiliana na TAS kupitia njia yoyote hapa chini.",
+    "whatsappLabel": "WhatsApp / Simu",
+    "emailLabel": "Barua pepe",
+    "instagramLabel": "Instagram",
+    "locationLabel": "Mahali",
+    "responseNote": "Kwa kawaida tunajibu ndani ya saa 24.",
+    "nextStepsTitle": "Nini kinafuata",
+    "nextSteps": [
+      {
+        "step": "1",
+        "title": "Tunapitia ombi lako",
+        "description": "Tunasoma maelezo ya mradi wako na kuandaa maswali muhimu."
+      },
+      {
+        "step": "2",
+        "title": "Tunakutafuta kwenye WhatsApp",
+        "description": "Tunawasiliana nawe kupitia namba uliyotoa ili kujadili malengo yako kwa uwazi."
+      },
+      {
+        "step": "3",
+        "title": "Tunakubaliana wigo na bei",
+        "description": "Unapata mpango ulio wazi, ratiba, na makadirio maalum kabla ya kazi kuanza."
+      }
+    ]
+  },
+  "form": {
+    "title": "Fomu ya Kuomba Mradi",
+    "projectTypeLabel": "Aina ya mradi",
+    "projectTypes": {
+      "website": "Tovuti",
+      "web-system": "Mfumo wa Wavuti",
+      "mobile-app": "Programu ya Simu",
+      "maintenance": "Matengenezo"
+    },
+    "nameLabel": "Jina kamili",
+    "namePlaceholder": "mf., Amina Mwangi",
+    "phoneLabel": "Namba ya simu (WhatsApp)",
+    "phoneHint": "Namba ya simu ya Tanzania. Tunapokea +255XXXXXXXXX, 255XXXXXXXXX, au 0XXXXXXXXX.",
+    "phonePlaceholder": "+255 7XX XXX XXX",
+    "descriptionLabel": "Maelezo ya mradi",
+    "descriptionPlaceholder": "Eleza unachotaka kujenga, malengo ya biashara yako, na muda unaolenga...",
+    "charactersLabel": "herufi",
+    "privacyNotePrefix": "Kwa kutuma fomu hii unakubali",
+    "privacyLinkLabel": "Sera yetu ya Faragha",
+    "submitButton": "Tuma Ombi la Mradi",
+    "submittingButton": "Inatuma ombi...",
+    "errors": {
+      "nameRequired": "Tafadhali weka jina lako kamili (herufi 2 hadi 80).",
+      "phoneInvalid": "Tafadhali weka namba sahihi ya simu ya Tanzania (tarakimu 9 baada ya +255 au 0).",
+      "descriptionShort": "Tafadhali andika angalau herufi 20 kueleza mradi wako.",
+      "descriptionLong": "Tafadhali punguza maelezo yasizidi herufi 2000.",
+      "submitFailed": "Hatukuweza kutuma ombi lako sasa hivi. Tafadhali jaribu tena au endelea moja kwa moja kwenye WhatsApp."
+    },
+    "successTitle": "Ombi limepokelewa",
+    "successMessage": "Asante, tumepokea ombi lako na tutawasiliana nawe kwenye WhatsApp hivi karibuni.",
+    "continueWhatsApp": "Endelea kwenye WhatsApp",
+    "sendAnother": "Tuma ombi jingine",
+    "retryButton": "Jaribu tena",
+    "referenceLabel": "Namba ya rejea",
+    "whatsAppSummaryIntro": "Habari TAS! Nimetuma ombi la mradi sasa hivi.",
+    "whatsAppLabels": {
+      "type": "Aina ya mradi",
+      "name": "Jina",
+      "phone": "Simu",
+      "description": "Maelezo"
+    },
+    "previewNote": "Fomu inatumia /api/lead kwenye Vercel (Supabase + Resend). Unaweza pia kutuma maelezo yako moja kwa moja kwenye WhatsApp hapa chini."
+  },
+  "privacyPage": {
+    "kicker": "Kisheria",
+    "title": "Sera ya Faragha",
+    "updated": "Ilisasishwa mwisho: Desemba 2026",
+    "intro": "Katika Tanzania Apps Solutions (TAS), tunaheshimu faragha yako na tunakusanya taarifa chache tu zinazohitajika kujibu maombi yako ya miradi.",
+    "sections": [
+      {
+        "title": "Taarifa tunazokusanya",
+        "body": "Unapotuma fomu ya kuomba mradi kwenye tovuti yetu, tunakusanya aina ya mradi uliyochagua, jina kamili, namba ya simu, maelezo ya mradi, lugha unayopendelea (Kiswahili au Kiingereza), na ukurasa ulipotuma ombi. Hatulazimishi barua pepe kwenye fomu."
+      },
+      {
+        "title": "Jinsi tunavyotumia taarifa zako",
+        "body": "Tunatumia taarifa hizi pekee kupitia ombi lako, kuwasiliana nawe kwenye WhatsApp au simu kujadili mradi wako, na kuandaa wigo na makadirio maalum. Hatuuzi, hatukodishi, wala hatutoi taarifa zako kwa wauzaji wa nje."
+      },
+      {
+        "title": "Jinsi taarifa zako zinavyohifadhiwa",
+        "body": "Maombi yanayotumwa hupitia HTTPS iliyosimbwa na kuhifadhiwa kwa usalama katika hifadhidata yetu binafsi yenye ulinzi wa server pekee, pamoja na kutumwa kwenye barua pepe yetu ya kampuni (tanzaniaappssolutions@gmail.com) ili tuweze kujibu haraka."
+      },
+      {
+        "title": "Kuomba taarifa zifutwe",
+        "body": "Ikiwa ungependa tufute maelezo ya ombi lako wakati wowote, tutumie barua pepe kwenda tanzaniaappssolutions@gmail.com ukitaja namba ya simu au jina ulilotumia, na tutaondoa rekodi yako."
+      }
+    ]
+  },
+  "footer": {
+    "blurb": "Tukiwa Arusha, Tanzania, tunasaidia biashara, taasisi, na jamii kukua kupitia tovuti, programu za simu, na mifumo maalum ya wavuti yenye uhakika.",
+    "quickLinksTitle": "Viungo vya Haraka",
+    "servicesTitle": "Huduma",
+    "contactTitle": "Mawasiliano",
+    "privacyLink": "Faragha",
+    "copyright": "© 2026 Tanzania Apps Solutions. Haki zote zimehifadhiwa."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Hatukuweza kupata ukurasa huo",
+    "description": "Kiungo ulichofuata huenda kimehamishwa au hakipo tena. Rudi nyumbani au wasiliana na TAS moja kwa moja.",
+    "homeCta": "Rudi Nyumbani",
+    "contactCta": "Wasiliana Nasi"
+  }
+}

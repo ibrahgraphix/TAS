@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "home": {
+      "title": "Tanzania Apps Solutions (TAS) | Modern Technology for Your Business",
+      "description": "TAS in Arusha, Tanzania builds websites, mobile apps, custom web systems, SEO, hosting, and domain integration. Modern technology. Real results."
+    },
+    "services": {
+      "title": "Services | Tanzania Apps Solutions (TAS)",
+      "description": "Explore six core IT services from TAS: Websites, Mobile Apps, Web Systems, SEO, Hosting, and Domain Integration in Arusha, Tanzania."
+    },
+    "portfolio": {
+      "title": "Portfolio | Tanzania Apps Solutions (TAS)",
+      "description": "Browse websites, e-commerce stores, and custom web systems crafted by Tanzania Apps Solutions for businesses across Tanzania."
+    },
+    "about": {
+      "title": "About Us | Tanzania Apps Solutions (TAS)",
+      "description": "Learn about Tanzania Apps Solutions, an Arusha-based technology company building structured digital systems for Tanzanian businesses and institutions."
+    },
+    "contact": {
+      "title": "Get a Quote | Tanzania Apps Solutions (TAS)",
+      "description": "Request a website, web system, mobile app, or maintenance quote from TAS. Direct WhatsApp follow-up from our team in Arusha, Tanzania."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Tanzania Apps Solutions (TAS)",
+      "description": "Plain-language overview of what information Tanzania Apps Solutions collects through the project request form and how to request deletion."
+    },
+    "notFound": {
+      "title": "Page Not Found | Tanzania Apps Solutions (TAS)",
+      "description": "The page you are looking for could not be found. Return to the Tanzania Apps Solutions homepage or get in touch."
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "brandName": "Tanzania Apps Solutions",
+    "tagline": "Modern Technology. Your Business. Real Results.",
+    "slogan": "Your business with a system, not chaos!",
+    "location": "Arusha, Tanzania",
+    "getQuote": "Get a Quote",
+    "viewWork": "View Our Work",
+    "viewAllProjects": "View All Projects",
+    "learnMore": "Learn more",
+    "requestService": "Request this service",
+    "viewCaseStudy": "View case study",
+    "startSimilar": "Start a similar project",
+    "visitLive": "Visit Live Site",
+    "liveLabel": "Live",
+    "chatWhatsApp": "Chat on WhatsApp",
+    "whatsappGreeting": "Hello TAS! I would like to discuss a digital project for my business.",
+    "backToPortfolio": "Back to Portfolio",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "languageToggleLabel": "Switch language",
+    "logoAlt": "Tanzania Apps Solutions logo"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Arusha, Tanzania",
+      "headline": "Build Your Digital Growth with TAS",
+      "subheadline": "We help businesses, institutions and communities build modern, productive systems, improve efficiency and reach more customers through technology.",
+      "primaryCta": "Get a Quote",
+      "secondaryCta": "View Our Work",
+      "mockupCaption": "Selected platforms built by Tanzania Apps Solutions"
+    },
+    "trust": {
+      "items": [
+        {
+          "title": "Secure & Reliable",
+          "subtitle": "Structured engineering and dependable hosting."
+        },
+        {
+          "title": "Creative Solutions",
+          "subtitle": "Tailored design focused on real business needs."
+        },
+        {
+          "title": "Satisfied Clients",
+          "subtitle": "Built around clear communication and practical results."
+        },
+        {
+          "title": "On-Time Delivery",
+          "subtitle": "Disciplined milestones from discovery to launch."
+        }
+      ]
+    },
+    "services": {
+      "kicker": "Our Services",
+      "title": "Six focused technology services for growing businesses",
+      "subtitle": "Every service is structured to bring clarity, speed, and dependable digital infrastructure to your work.",
+      "exploreAll": "Explore all services"
+    },
+    "featured": {
+      "kicker": "Selected Work",
+      "title": "Recent projects built for Tanzanian businesses",
+      "subtitle": "Real platforms across construction, fashion, tourism, and hospitality."
+    },
+    "process": {
+      "kicker": "How We Work",
+      "title": "A clear path from idea to launch",
+      "subtitle": "No guesswork or endless waiting. We keep every stage simple and transparent.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Discover",
+          "description": "We listen to your goals, review how your business operates today, and agree on a practical scope."
+        },
+        {
+          "number": "02",
+          "title": "Design",
+          "description": "We map out clean layouts, user flows, and mobile-first screens before writing production code."
+        },
+        {
+          "number": "03",
+          "title": "Build",
+          "description": "We develop your website, mobile app, or web system with modern tools, security, and speed."
+        },
+        {
+          "number": "04",
+          "title": "Launch & Support",
+          "description": "We connect your domain, deploy to reliable hosting, and stay available as your business grows."
+        }
+      ]
+    },
+    "why": {
+      "kicker": "Why TAS",
+      "title": "Practical technology grounded in how Tanzanian businesses operate",
+      "subtitle": "Your business with a system, not chaos!",
+      "points": [
+        {
+          "title": "Local Understanding",
+          "description": "We design for Tanzanian buyers, mobile-first browsing habits, and real day-to-day workflows across local industries."
+        },
+        {
+          "title": "WhatsApp-First Communication",
+          "description": "Quick check-ins, clear progress updates, and direct support right where you already talk to your customers."
+        },
+        {
+          "title": "Modern Technology",
+          "description": "Fast, maintainable stacks using React, TypeScript, Node.js, Golang, PostgreSQL, Supabase, and Tailwind CSS."
+        },
+        {
+          "title": "Ongoing Support",
+          "description": "From domain setup and hosting to updates and SEO improvements, we help keep your system running smoothly."
+        }
+      ]
+    },
+    "ctaBanner": {
+      "title": "Ready to start your project?",
+      "subtitle": "Tell us what you want to build. We will review your request and follow up directly on WhatsApp to discuss scope and next steps.",
+      "primaryCta": "Get a Quote",
+      "whatsappCta": "Message on WhatsApp"
+    }
+  },
+  "servicesPage": {
+    "kicker": "What We Build",
+    "title": "Technology services designed for clarity and growth",
+    "subtitle": "Six core services covering everything from your first business website to custom web systems, mobile apps, search visibility, hosting, and domain setup.",
+    "includedLabel": "What is included",
+    "idealForLabel": "Ideal for",
+    "faq": {
+      "kicker": "Common Questions",
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How long does it take to build a website or web system?",
+          "answer": "Timelines depend on the scope, number of pages, and custom features you need. Once you send your request, we review the details and share a realistic schedule before starting."
+        },
+        {
+          "question": "How much do your services cost?",
+          "answer": "We do not publish fixed prices because every business has different requirements. We discuss the price after you send your request so you only pay for what your project actually needs."
+        },
+        {
+          "question": "Do you provide ongoing maintenance after launch?",
+          "answer": "Yes. We offer hosting setup, security updates, domain management, SEO improvements, and ongoing technical support so your website or system stays reliable."
+        },
+        {
+          "question": "Can you build my website in both Swahili and English?",
+          "answer": "Yes. Bilingual English and Swahili websites are built cleanly so your visitors can switch languages instantly without losing their place."
+        },
+        {
+          "question": "How does payment work?",
+          "answer": "After we agree on the exact scope, deliverables, and timeline over WhatsApp or email, we share a clear milestone payment plan before work begins."
+        }
+      ]
+    }
+  },
+  "portfolioPage": {
+    "kicker": "Our Portfolio",
+    "title": "Work built for real businesses",
+    "subtitle": "Explore websites, online stores, and custom web systems crafted by Tanzania Apps Solutions.",
+    "filters": {
+      "all": "All",
+      "website": "Websites",
+      "web-system": "Web Systems",
+      "mobile-app": "Mobile Apps",
+      "e-commerce": "E-commerce"
+    },
+    "emptyState": "No projects match this filter yet. Check back soon or ask us about building a project in this category.",
+    "techStackLabel": "Technology",
+    "overviewLabel": "Project Overview",
+    "challengeLabel": "The Challenge",
+    "builtLabel": "What We Built",
+    "notFoundTitle": "Project not found",
+    "notFoundText": "We could not find that case study. Browse all portfolio projects instead.",
+    "screenshotDisclaimer": "Illustrative interface preview. Replace with production screenshot in /public/projects/."
+  },
+  "aboutPage": {
+    "kicker": "About TAS",
+    "title": "Helping Tanzanian businesses run on systems, not chaos",
+    "storyTitle": "Our Story",
+    "storyParagraphs": [
+      "Tanzania Apps Solutions (TAS) is a focused, Arusha-based technology company built to help businesses, institutions, and communities across Tanzania put modern digital tools to work.",
+      "Too many capable businesses lose customers or time because they rely on scattered messages, manual records, or outdated websites that do not work well on mobile phones. We build clear, practical websites, mobile apps, and custom web systems that replace friction with structure.",
+      "We keep our process direct and honest: listen closely, design cleanly, build with dependable technology, and stay reachable on WhatsApp when you need support."
+    ],
+    "missionTitle": "Our Mission",
+    "missionText": "Driving digital transformation in Tanzania through innovative and accessible technology solutions.",
+    "visionTitle": "Our Vision",
+    "visionText": "To be Tanzania's leading digital solutions provider, empowering businesses and communities.",
+    "valuesTitle": "Core Values",
+    "values": [
+      {
+        "title": "Clarity",
+        "description": "Plain language, structured systems, and transparent communication from start to finish."
+      },
+      {
+        "title": "Reliability",
+        "description": "Dependable code, secure hosting, and thoughtful architecture built to serve your business day after day."
+      },
+      {
+        "title": "Accessibility",
+        "description": "Mobile-first, fast-loading digital solutions that reach Tanzanian customers comfortably on any device."
+      },
+      {
+        "title": "Accountability",
+        "description": "We honor agreed scopes, communicate openly on timelines, and stand behind the work we deliver."
+      }
+    ],
+    "techTitle": "Technology We Use",
+    "techSubtitle": "Modern, proven tools selected for speed, security, and long-term maintainability."
+  },
+  "contactPage": {
+    "kicker": "Get a Quote",
+    "title": "Tell us about your project",
+    "subtitle": "Send us a few details below. No email required from you—we follow up directly on WhatsApp.",
+    "directTitle": "Direct Contact",
+    "directSubtitle": "Prefer to message us right away? Reach TAS directly through any channel below.",
+    "whatsappLabel": "WhatsApp / Phone",
+    "emailLabel": "Email",
+    "instagramLabel": "Instagram",
+    "locationLabel": "Location",
+    "responseNote": "We usually reply within 24 hours.",
+    "nextStepsTitle": "What happens next",
+    "nextSteps": [
+      {
+        "step": "1",
+        "title": "We review your request",
+        "description": "We read your project description and prepare relevant questions."
+      },
+      {
+        "step": "2",
+        "title": "We contact you on WhatsApp",
+        "description": "We reach out on the phone number you provided to discuss goals clearly."
+      },
+      {
+        "step": "3",
+        "title": "We agree scope and price",
+        "description": "You receive a clear plan, timeline, and custom quote before work begins."
+      }
+    ]
+  },
+  "form": {
+    "title": "Project Request Form",
+    "projectTypeLabel": "Project type",
+    "projectTypes": {
+      "website": "Website",
+      "web-system": "Web System",
+      "mobile-app": "Mobile App",
+      "maintenance": "Maintenance"
+    },
+    "nameLabel": "Full name",
+    "namePlaceholder": "e.g., Amina Mwangi",
+    "phoneLabel": "Phone number (WhatsApp)",
+    "phoneHint": "Tanzanian mobile number. Accepts +255XXXXXXXXX, 255XXXXXXXXX, or 0XXXXXXXXX.",
+    "phonePlaceholder": "+255 7XX XXX XXX",
+    "descriptionLabel": "Project description",
+    "descriptionPlaceholder": "Describe what you want to build, your business goals, and any timeline you have in mind...",
+    "charactersLabel": "characters",
+    "privacyNotePrefix": "By submitting this form you agree to our",
+    "privacyLinkLabel": "Privacy Policy",
+    "submitButton": "Send Project Request",
+    "submittingButton": "Sending request...",
+    "errors": {
+      "nameRequired": "Please enter your full name (2 to 80 characters).",
+      "phoneInvalid": "Please enter a valid Tanzanian mobile number (9 digits after +255 or 0).",
+      "descriptionShort": "Please share at least 20 characters describing your project.",
+      "descriptionLong": "Please keep your description under 2000 characters.",
+      "submitFailed": "We could not send your request right now. Please try again or continue directly on WhatsApp."
+    },
+    "successTitle": "Request received",
+    "successMessage": "Thank you, we received your request and will contact you on WhatsApp shortly.",
+    "continueWhatsApp": "Continue on WhatsApp",
+    "sendAnother": "Send another request",
+    "retryButton": "Try again",
+    "referenceLabel": "Reference",
+    "whatsAppSummaryIntro": "Hello TAS! I just submitted a project request.",
+    "whatsAppLabels": {
+      "type": "Project type",
+      "name": "Name",
+      "phone": "Phone",
+      "description": "Description"
+    },
+    "previewNote": "Form submission uses /api/lead on Vercel (Supabase + Resend). You can also send your details directly on WhatsApp below."
+  },
+  "privacyPage": {
+    "kicker": "Legal",
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "intro": "At Tanzania Apps Solutions (TAS), we respect your privacy and collect only the minimum information needed to respond to your project inquiries.",
+    "sections": [
+      {
+        "title": "Information we collect",
+        "body": "When you submit the project request form on our website, we collect your selected project type, full name, phone number, project description, preferred language (English or Swahili), and the page from which you sent the request. We do not require your email address on the form."
+      },
+      {
+        "title": "How we use your information",
+        "body": "We use these details solely to review your request, contact you on WhatsApp or by phone to discuss your project, and prepare a tailored scope and quote. We do not sell, rent, or share your contact information with third-party marketers."
+      },
+      {
+        "title": "How your data is stored",
+        "body": "Submitted requests are transmitted over encrypted HTTPS and stored securely in our private project database with restricted server-only access, as well as forwarded to our company inbox (tanzaniaappssolutions@gmail.com) so we can reply promptly."
+      },
+      {
+        "title": "Requesting deletion",
+        "body": "If you would like us to delete your submitted inquiry details at any time, email us at tanzaniaappssolutions@gmail.com with the phone number or name used in your request, and we will remove your record."
+      }
+    ]
+  },
+  "footer": {
+    "blurb": "Based in Arusha, Tanzania, we help businesses, institutions, and communities grow through dependable websites, mobile apps, and custom web systems.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "privacyLink": "Privacy",
+    "copyright": "© 2026 Tanzania Apps Solutions. All rights reserved."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "We could not find that page",
+    "description": "The link you followed may have moved or no longer exists. Return home or contact TAS directly.",
+    "homeCta": "Go to Homepage",
+    "contactCta": "Contact Us"
+  }
+}

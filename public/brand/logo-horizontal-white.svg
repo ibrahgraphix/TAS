@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 96" width="380" height="96" fill="none" role="img" aria-label="Tanzania Apps Solutions">
+  <g transform="translate(8, 8) scale(0.6667)">
+    <circle cx="60" cy="60" r="54" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M30 40H90" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M60 40V84" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <path d="M34 62L46 82L54 68" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M68 78C74 84 86 83 87 74C88 65 71 64 72 56C73 49 84 48 89 53" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="90" cy="40" r="5" fill="#FFCC00"/>
+  </g>
+  <text x="104" y="49" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="-0.02em">TAS</text>
+  <text x="105" y="72" fill="#E8F6EE" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="0.09em">TANZANIA APPS SOLUTIONS</text>
+</svg>
