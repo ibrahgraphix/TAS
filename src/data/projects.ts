@@ -21,7 +21,7 @@ export interface ProjectItem {
   liveUrl?: string;
   featured?: boolean;
   accentColor: string;
-  mockupDevice: 'laptop' | 'tablet' | 'dual';
+  mockupDevice: 'laptop' | 'tablet' | 'phone' | 'dual';
 }
 
 export const PROJECTS: ProjectItem[] = [
@@ -625,7 +625,7 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: '',
     featured: false,
     accentColor: '#0B3D2E',
-    mockupDevice: 'laptop',
+    mockupDevice: 'phone',
   },
   {
     slug: 'alibhai-points',
@@ -668,6 +668,6 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: '',
     featured: false,
     accentColor: '#009A4E',
-    mockupDevice: 'laptop',
+    mockupDevice: 'phone',
   },
 ];

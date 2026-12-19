@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, Check, ExternalLink } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 import { PROJECTS } from '../data/projects';
 import { SeoHead } from '../components/SeoHead';
-import { LaptopMockup } from '../components/DeviceMockup';
+import { LaptopMockup, PhoneMockup, TabletMockup } from '../components/DeviceMockup';
 
 export default function ProjectDetailPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -96,15 +96,32 @@ export default function ProjectDetailPage() {
         </div>
       </section>
 
-      {/* Big Mockup Showcase */}
+      {/* Device Showcase */}
       <section className="py-12 sm:py-16 bg-cream">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <LaptopMockup
-            src={project.screenshotUrl}
-            alt={`${project.name} interface preview`}
-            title={project.name}
-            loading="eager"
-          />
+          {project.mockupDevice === 'phone' ? (
+            <PhoneMockup
+              src={project.screenshotUrl}
+              alt={`${project.name} interface preview`}
+              title={project.name}
+              loading="eager"
+            />
+          ) : project.mockupDevice === 'tablet' ? (
+            <TabletMockup
+              src={project.screenshotUrl}
+              alt={`${project.name} interface preview`}
+              title={project.name}
+              loading="eager"
+              className="max-w-2xl mx-auto"
+            />
+          ) : (
+            <LaptopMockup
+              src={project.screenshotUrl}
+              alt={`${project.name} interface preview`}
+              title={project.name}
+              loading="eager"
+            />
+          )}
           <p className="mt-6 text-xs text-muted text-center">
             {t.portfolioPage.screenshotDisclaimer}
           </p>

@@ -104,3 +104,32 @@ export function TabletMockup({
     </div>
   );
 }
+
+interface PhoneMockupProps {
+  src: string;
+  alt: string;
+  title: string;
+  loading?: 'lazy' | 'eager';
+  className?: string;
+}
+
+export function PhoneMockup({
+  src,
+  alt,
+  title,
+  loading = 'lazy',
+  className = 'w-full max-w-[280px]',
+}: PhoneMockupProps) {
+  return (
+    <div className={`mx-auto ${className}`}>
+      <div className="rounded-[2rem] bg-[#101D18] p-2 sm:p-2.5 shadow-2xl shadow-forest/25 border border-white/15">
+        <div className="flex justify-center mb-2" aria-hidden="true">
+          <span className="w-16 sm:w-20 h-1.5 rounded-full bg-white/20" />
+        </div>
+        <div className="aspect-[9/19] w-full overflow-hidden rounded-[1.4rem] bg-cream">
+          <ScreenshotImage src={src} alt={alt} title={title} loading={loading} />
+        </div>
+      </div>
+    </div>
+  );
+}
