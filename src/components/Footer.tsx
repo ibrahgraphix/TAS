@@ -19,7 +19,7 @@ export function Footer() {
               className="inline-flex items-center gap-3 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-lg"
             >
               <img
-                src="/brand/logo-mark-white.svg"
+                src="/favicon.png"
                 alt={t.common.logoAlt}
                 className="h-12 w-12 shrink-0"
                 width={48}
